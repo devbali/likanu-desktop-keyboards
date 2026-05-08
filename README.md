@@ -37,6 +37,12 @@ A custom QWERTY-based keyboard layout with specialized character mappings for li
 | Shift+U | ¯ſ     |
 | Shift+O | ¯ʃ     |
 
+## Switching Between Layouts
+
+- **Linux**: Use your desktop environment's keyboard indicator (GNOME/KDE/XFCE top panel) or `setxkbmap -layout us` to switch back
+- **macOS**: Use the Input Source menu in the menu bar (flag icon) or `Cmd+Space`
+- **Windows**: Press `Ctrl+Shift+L` to toggle between Likanu and normal QWERTY
+
 ## Installation
 
 ### Linux (X11)
@@ -71,8 +77,14 @@ Then:
 # Run PowerShell as Administrator
 cd windows
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-.\Install-CustomLayout.ps1
+.\Install.ps1
 ```
+
+The layout will:
+- Install AutoHotkey automatically if needed
+- Run on startup
+- Show a system tray icon
+- **Toggle with Ctrl+Shift+L** to switch between Likanu and normal QWERTY
 
 **Alternative:** Import `windows/CustomLayout.json` into PowerToys Keyboard Manager
 

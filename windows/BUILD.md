@@ -9,18 +9,27 @@ Uses AutoHotkey for a lightweight, modern approach.
 ```powershell
 # Run PowerShell as Administrator
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-.\Install-CustomLayout.ps1
+.\Install.ps1
 ```
 
 The script will:
 1. Install AutoHotkey via winget (if not present)
 2. Create and activate the custom layout
 3. Set it to start automatically on login
+4. Show a system tray icon for easy toggling
+
+### Toggle Layouts
+
+**Press `Ctrl+Shift+L`** to switch between:
+- **Enabled**: Likanu custom characters
+- **Disabled**: Normal QWERTY keyboard
+
+The system tray icon shows the current state.
 
 ### Uninstall
 
 ```powershell
-.\Install-CustomLayout.ps1 -Uninstall
+.\Install.ps1 -Uninstall
 ```
 
 ### Alternative: PowerToys Keyboard Manager
