@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE keyboard SYSTEM "file://localhost/System/Library/DTDs/KeyboardLayout.dtd">
+<keyboard group="0" id="1000" name="CustomLayout" maxout="1">
+  <layouts>
+    <layout first="0" last="0" mapSet="ANSI" modifiers="Modifiers"/>
+  </layouts>
+  
+  <modifierMap id="Modifiers" defaultIndex="0">
+    <keyMapSelect mapIndex="0">
+      <modifier keys=""/>
+    </keyMapSelect>
+    <keyMapSelect mapIndex="1">
+      <modifier keys="shift"/>
+    </keyMapSelect>
+  </modifierMap>
+  
+  <keyMapSet id="ANSI">
+    <!-- Normal (unshifted) -->
+    <keyMap index="0">
+      <key code="0" output="o"/>      <!-- A -> o -->
+      <key code="1" output="ɤ"/>      <!-- S -> ɤ -->
+      <key code="2" output="d"/>      <!-- D unchanged -->
+      <key code="3" output="¯"/>      <!-- F -> ¯ -->
+      <key code="4" output="ɵ"/>      <!-- H -> ɵ -->
+      <key code="5" output="g"/>      <!-- G unchanged -->
+      <key code="6" output="z"/>      <!-- Z unchanged -->
+      <key code="7" output="x"/>      <!-- X unchanged -->
+      <key code="8" output="ɛ"/>      <!-- C -> ɛ -->
+      <key code="9" output="v"/>      <!-- V unchanged -->
+      <key code="11" output="b"/>     <!-- B unchanged -->
+      <key code="12" output="q"/>     <!-- Q unchanged -->
+      <key code="13" output="ɕ"/>     <!-- W -> ɕ -->
+      <key code="14" output="ȷ"/>     <!-- E -> ȷ -->
+      <key code="15" output="r"/>     <!-- R unchanged -->
+      <key code="16" output="y"/>     <!-- Y unchanged -->
+      <key code="17" output="ʌ"/>     <!-- T -> ʌ -->
+      <key code="31" output="ʃ"/>     <!-- O -> ʃ -->
+      <key code="32" output="ſ"/>     <!-- U -> ſ -->
+      <key code="33" output="["/>     <!-- [ unchanged -->
+      <key code="34" output="ı"/>     <!-- I -> ı -->
+      <key code="35" output="ʜ"/>     <!-- P -> ʜ -->
+      <key code="37" output="ʋ"/>     <!-- L -> ʋ -->
+      <key code="38" output="ɂ"/>     <!-- J -> ɂ -->
+      <key code="39" output="'"/>     <!-- ' unchanged -->
+      <key code="40" output="x"/>     <!-- K -> x -->
+      <key code="41" output=";"/>     <!-- ; unchanged -->
+      <key code="42" output="]"/>     <!-- ] unchanged -->
+      <key code="43" output="､"/>     <!-- , -> ､ -->
+      <key code="44" output="≈"/>     <!-- / -> ≈ -->
+      <key code="45" output="ƨ"/>     <!-- N -> ƨ -->
+      <key code="46" output="ɞ"/>     <!-- M -> ɞ -->
+      <key code="47" output=":"/>     <!-- . -> : -->
+      <key code="49" output=" "/>     <!-- Space unchanged -->
+    </keyMap>
+    
+    <!-- Shifted -->
+    <keyMap index="1">
+      <key code="0" output="¯"/>      <!-- Shift+A -> ¯ -->
+      <key code="1" output="ɤ"/>      <!-- Shift+S -> ɤ (same) -->
+      <key code="2" output="D"/>      <!-- Shift+D -->
+      <key code="3" output="¯"/>      <!-- Shift+F -> ¯ (same) -->
+      <key code="4" output="ɵ"/>      <!-- Shift+H -> ɵ (same) -->
+      <key code="5" output="G"/>      <!-- Shift+G -->
+      <key code="6" output="Z"/>      <!-- Shift+Z -->
+      <key code="7" output="X"/>      <!-- Shift+X -->
+      <key code="8" output="ɛ"/>      <!-- Shift+C -> ɛ (same) -->
+      <key code="9" output="V"/>      <!-- Shift+V -->
+      <key code="11" output="B"/>     <!-- Shift+B -->
+      <key code="12" output="Q"/>     <!-- Shift+Q -->
+      <key code="13" output="ɕ"/>     <!-- Shift+W -> ɕ (same) -->
+      <key code="14" output="¯ȷ"/>    <!-- Shift+E -> ¯ȷ -->
+      <key code="15" output="R"/>     <!-- Shift+R -->
+      <key code="16" output="Y"/>     <!-- Shift+Y -->
+      <key code="17" output="ʌ"/>     <!-- Shift+T -> ʌ (same) -->
+      <key code="31" output="¯ʃ"/>    <!-- Shift+O -> ¯ʃ -->
+      <key code="32" output="¯ſ"/>    <!-- Shift+U -> ¯ſ -->
+      <key code="33" output="‹"/>     <!-- Shift+[ -> ‹ -->
+      <key code="34" output="¯ı"/>    <!-- Shift+I -> ¯ı -->
+      <key code="35" output="ʜ"/>     <!-- Shift+P -> ʜ (same) -->
+      <key code="37" output="ʋ"/>     <!-- Shift+L -> ʋ (same) -->
+      <key code="38" output="ɂ"/>     <!-- Shift+J -> ɂ (same) -->
+      <key code="39" output="&#x0022;"/>  <!-- Shift+' -> " -->
+      <key code="40" output="x"/>     <!-- Shift+K -> x (same) -->
+      <key code="41" output="–"/>     <!-- Shift+; -> – -->
+      <key code="42" output="›"/>     <!-- Shift+] -> › -->
+      <key code="43" output="､"/>     <!-- Shift+, -> ､ (same) -->
+      <key code="44" output="ʭ"/>     <!-- Shift+/ -> ʭ -->
+      <key code="45" output="ƨ"/>     <!-- Shift+N -> ƨ (same) -->
+      <key code="46" output="ɞ"/>     <!-- Shift+M -> ɞ (same) -->
+      <key code="47" output=":"/>     <!-- Shift+. -> : (same) -->
+      <key code="49" output=" "/>     <!-- Shift+Space unchanged -->
+    </keyMap>
+  </keyMapSet>
+</keyboard>

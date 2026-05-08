@@ -1,0 +1,25 @@
+# Build artifacts
+*.dll
+*.exe
+*.msi
+*.log
+*.tmp
+
+# macOS
+.DS_Store
+*.bundle
+
+# Windows
+Thumbs.db
+*.cab
+*.inf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
