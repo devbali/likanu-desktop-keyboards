@@ -20,13 +20,19 @@ Type: `Shift+A`, `Shift+I`, `Shift+E`, `Shift+U`, `Shift+O`
 
 Expected output: `¯`, `¯ı`, `¯ȷ`, `¯ſ`, `¯ʃ`
 
+## Unmapped Letters
+
+Type: `q r y d g z x v b`
+
+Expected: (nothing outputs)
+
 ## Sample Text
 
 Normal typing: `The quick brown fox jumps`
 
-Expected: `ʌɵȷ qſıɛx ʋɤʃɕƨ ¯ʃʌ ɂſɞʜɤ`
+Expected: `ʌɵȷ     ʋɤʃɕ ¯ʃ ɂſɞʜɤ`
 
-(Note: Some characters may need to be typed as Shift+key for the mapped versions)
+(Note: q, r, y, d, g, z, x, v, b produce no output)
 
 ## Troubleshooting
 

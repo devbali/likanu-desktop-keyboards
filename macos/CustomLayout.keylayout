@@ -19,20 +19,20 @@
     <keyMap index="0">
       <key code="0" output="o"/>      <!-- A -> o -->
       <key code="1" output="ɤ"/>      <!-- S -> ɤ -->
-      <key code="2" output="d"/>      <!-- D unchanged -->
+      <key code="2" output=""/>       <!-- D -> nothing -->
       <key code="3" output="¯"/>      <!-- F -> ¯ -->
       <key code="4" output="ɵ"/>      <!-- H -> ɵ -->
-      <key code="5" output="g"/>      <!-- G unchanged -->
-      <key code="6" output="z"/>      <!-- Z unchanged -->
-      <key code="7" output="x"/>      <!-- X unchanged -->
+      <key code="5" output=""/>       <!-- G -> nothing -->
+      <key code="6" output=""/>       <!-- Z -> nothing -->
+      <key code="7" output=""/>       <!-- X -> nothing -->
       <key code="8" output="ɛ"/>      <!-- C -> ɛ -->
-      <key code="9" output="v"/>      <!-- V unchanged -->
-      <key code="11" output="b"/>     <!-- B unchanged -->
-      <key code="12" output="q"/>     <!-- Q unchanged -->
+      <key code="9" output=""/>       <!-- V -> nothing -->
+      <key code="11" output=""/>      <!-- B -> nothing -->
+      <key code="12" output=""/>      <!-- Q -> nothing -->
       <key code="13" output="ɕ"/>     <!-- W -> ɕ -->
       <key code="14" output="ȷ"/>     <!-- E -> ȷ -->
-      <key code="15" output="r"/>     <!-- R unchanged -->
-      <key code="16" output="y"/>     <!-- Y unchanged -->
+      <key code="15" output=""/>      <!-- R -> nothing -->
+      <key code="16" output=""/>      <!-- Y -> nothing -->
       <key code="17" output="ʌ"/>     <!-- T -> ʌ -->
       <key code="31" output="ʃ"/>     <!-- O -> ʃ -->
       <key code="32" output="ſ"/>     <!-- U -> ſ -->
@@ -57,20 +57,20 @@
     <keyMap index="1">
       <key code="0" output="¯"/>      <!-- Shift+A -> ¯ -->
       <key code="1" output="ɤ"/>      <!-- Shift+S -> ɤ (same) -->
-      <key code="2" output="D"/>      <!-- Shift+D -->
+      <key code="2" output=""/>       <!-- Shift+D -> nothing -->
       <key code="3" output="¯"/>      <!-- Shift+F -> ¯ (same) -->
       <key code="4" output="ɵ"/>      <!-- Shift+H -> ɵ (same) -->
-      <key code="5" output="G"/>      <!-- Shift+G -->
-      <key code="6" output="Z"/>      <!-- Shift+Z -->
-      <key code="7" output="X"/>      <!-- Shift+X -->
+      <key code="5" output=""/>       <!-- Shift+G -> nothing -->
+      <key code="6" output=""/>       <!-- Shift+Z -> nothing -->
+      <key code="7" output=""/>       <!-- Shift+X -> nothing -->
       <key code="8" output="ɛ"/>      <!-- Shift+C -> ɛ (same) -->
-      <key code="9" output="V"/>      <!-- Shift+V -->
-      <key code="11" output="B"/>     <!-- Shift+B -->
-      <key code="12" output="Q"/>     <!-- Shift+Q -->
+      <key code="9" output=""/>       <!-- Shift+V -> nothing -->
+      <key code="11" output=""/>      <!-- Shift+B -> nothing -->
+      <key code="12" output=""/>      <!-- Shift+Q -> nothing -->
       <key code="13" output="ɕ"/>     <!-- Shift+W -> ɕ (same) -->
       <key code="14" output="¯ȷ"/>    <!-- Shift+E -> ¯ȷ -->
-      <key code="15" output="R"/>     <!-- Shift+R -->
-      <key code="16" output="Y"/>     <!-- Shift+Y -->
+      <key code="15" output=""/>      <!-- Shift+R -> nothing -->
+      <key code="16" output=""/>      <!-- Shift+Y -> nothing -->
       <key code="17" output="ʌ"/>     <!-- Shift+T -> ʌ (same) -->
       <key code="31" output="¯ʃ"/>    <!-- Shift+O -> ¯ʃ -->
       <key code="32" output="¯ſ"/>    <!-- Shift+U -> ¯ſ -->

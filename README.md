@@ -4,7 +4,7 @@ A custom QWERTY-based keyboard layout with specialized character mappings for li
 
 ## Character Mappings
 
-### Letters
+### Mapped Letters
 | Key | Output | Key | Output |
 |-----|--------|-----|--------|
 | f   | ¯      | a   | o      |
@@ -16,6 +16,8 @@ A custom QWERTY-based keyboard layout with specialized character mappings for li
 | c   | ɛ      | i   | ı      |
 | e   | ȷ      | u   | ſ      |
 | o   | ʃ      |     |        |
+
+**Unmapped letters output nothing:** q, r, y, d, g, z, x, v, b
 
 ### Punctuation
 | Key | Output | Key | Output |

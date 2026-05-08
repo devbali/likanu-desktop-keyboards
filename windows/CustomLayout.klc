@@ -33,12 +33,12 @@ LAYOUT		;an extra '@' at the end is a dead key
 0c	OEM_MINUS	0	002d	005f		// HYPHEN-MINUS, LOW LINE
 0d	OEM_PLUS	0	003d	002b		// EQUALS SIGN, PLUS SIGN
 
-10	Q		0	q	Q		// q, Q unchanged
+10	Q		0	-1	-1		// Q -> nothing
 11	W		0	0255	0255		// W -> ɕ U+0255
 12	E		0	0237	0304		// E -> ȷ, Shift+E -> ¯ȷ (combining: ¯+ȷ)
-13	R		0	r	R		// r, R unchanged
+13	R		0	-1	-1		// R -> nothing
 14	T		0	028c	028c		// T -> ʌ U+028C
-15	Y		0	y	Y		// y, Y unchanged
+15	Y		0	-1	-1		// Y -> nothing
 16	U		0	017f	0304		// U -> ſ, Shift+U -> ¯ſ (combining)
 17	I		0	0131	0304		// I -> ı, Shift+I -> ¯ı (combining)
 18	O		0	0283	0304		// O -> ʃ, Shift+O -> ¯ʃ (combining)
@@ -48,9 +48,9 @@ LAYOUT		;an extra '@' at the end is a dead key
 
 1e	A		0	006f	00af		// A -> o, Shift+A -> ¯
 1f	S		0	0264	0264		// S -> ɤ U+0264
-20	D		0	d	D		// d, D unchanged
+20	D		0	-1	-1		// D -> nothing
 21	F		0	00af	00af		// F -> ¯ U+00AF
-22	G		0	g	G		// g, G unchanged
+22	G		0	-1	-1		// G -> nothing
 23	H		0	0275	0275		// H -> ɵ U+0275
 24	J		0	0242	0242		// J -> ɂ U+0242
 25	K		0	x	x		// K -> x
@@ -58,11 +58,11 @@ LAYOUT		;an extra '@' at the end is a dead key
 27	OEM_1		0	003b	2013		// SEMICOLON, : -> –
 28	OEM_7		0	0027	0022		// APOSTROPHE, QUOTATION MARK
 
-2c	Z		0	z	Z		// z, Z unchanged
-2d	X		0	x	X		// x, X unchanged
+2c	Z		0	-1	-1		// Z -> nothing
+2d	X		0	-1	-1		// X -> nothing
 2e	C		0	025b	025b		// C -> ɛ U+025B
-2f	V		0	v	V		// v, V unchanged
-30	B		0	b	B		// b, B unchanged
+2f	V		0	-1	-1		// V -> nothing
+30	B		0	-1	-1		// B -> nothing
 31	N		0	01a8	01a8		// N -> ƨ U+01A8
 32	M		0	029e	029e		// M -> ɞ U+029E
 33	OEM_COMMA	0	ff64	ff64		// , -> ､ U+FF64
