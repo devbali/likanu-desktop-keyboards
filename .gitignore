@@ -5,6 +5,9 @@
 *.log
 *.tmp
 
+# AutoHotkey compiled
+*.exe
+
 # macOS
 .DS_Store
 *.bundle
@@ -13,6 +16,7 @@
 Thumbs.db
 *.cab
 *.inf
+*.ahk.bak
 
 # IDE
 .vscode/

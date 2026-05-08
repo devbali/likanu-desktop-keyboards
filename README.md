@@ -66,30 +66,30 @@ Then:
 
 ### Windows
 
-```bash
+**Modern method (AutoHotkey):**
+```powershell
+# Run PowerShell as Administrator
 cd windows
-# Run as Administrator:
-setup.exe
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+.\Install-CustomLayout.ps1
 ```
 
-Or manually:
-1. Run `CustomLayout.exe` to install
-2. Reboot
-3. Go to Settings → Time & Language → Language → Preferred languages
-4. Click your language → Options → Add a keyboard → CustomLayout
+**Alternative:** Import `windows/CustomLayout.json` into PowerToys Keyboard Manager
+
+See `windows/BUILD.md` for details.
 
 ## Building from Source
 
-Each platform directory contains build scripts:
-- **Linux**: `make` (requires xkbcomp)
-- **macOS**: `build.sh` (requires Xcode)
-- **Windows**: See `windows/BUILD.md` (requires Microsoft Keyboard Layout Creator)
+Each platform directory contains build/install scripts:
+- **Linux**: `install.sh` (requires xkbcomp)
+- **macOS**: `install.sh` (copies bundle)
+- **Windows**: `Install-CustomLayout.ps1` (uses AutoHotkey)
 
 ## Uninstalling
 
 - **Linux**: `setxkbmap -layout us && sudo rm /usr/share/X11/xkb/symbols/custom-layout`
 - **macOS**: `sudo rm -rf /Library/Keyboard\ Layouts/CustomLayout.bundle`
-- **Windows**: Control Panel → Programs → Uninstall CustomLayout
+- **Windows**: `.\Install-CustomLayout.ps1 -Uninstall`
 
 ## License
 

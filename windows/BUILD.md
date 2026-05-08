@@ -1,29 +1,46 @@
-# Building for Windows
+# Windows Installation
 
-## Prerequisites
+## Modern Method (Recommended)
 
-- Microsoft Keyboard Layout Creator (MSKLC) 1.4
-  - Download from: https://www.microsoft.com/en-us/download/details.aspx?id=102134
+Uses AutoHotkey for a lightweight, modern approach.
 
-## Building
+### Quick Install
 
-1. Open Microsoft Keyboard Layout Creator
-2. File → Load Source File → Select `CustomLayout.klc`
-3. Project → Build DLL and Setup Package
-4. The installer will be created in the output directory
+```powershell
+# Run PowerShell as Administrator
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+.\Install-CustomLayout.ps1
+```
 
-## Manual Installation
+The script will:
+1. Install AutoHotkey via winget (if not present)
+2. Create and activate the custom layout
+3. Set it to start automatically on login
 
-If you don't have MSKLC:
+### Uninstall
 
-1. Use the pre-built `CustomLayout.msi` (if provided)
-2. Run as Administrator
-3. Reboot
-4. Go to Settings → Time & Language → Language
-5. Add keyboard: CustomLayout
+```powershell
+.\Install-CustomLayout.ps1 -Uninstall
+```
+
+### Alternative: PowerToys Keyboard Manager
+
+1. Install [PowerToys](https://learn.microsoft.com/windows/powertoys/install)
+2. Open PowerToys Settings → Keyboard Manager
+3. Import `CustomLayout.json`
+
+## Legacy Method (MSKLC)
+
+**Note:** MSKLC is discontinued and not recommended for modern Windows.
+
+If you must use it:
+1. Download MSKLC 1.4 from Microsoft
+2. Load `CustomLayout.klc`
+3. Build DLL and setup package
 
 ## Notes
 
-- The `.klc` file can be edited in a text editor if you need to adjust mappings
-- Shift+vowel combinations for macrons use Unicode combining characters
-- Windows may require a reboot after installation
+- AutoHotkey runs in the background and uses minimal resources
+- The layout activates immediately (no reboot needed)
+- Compatible with Windows 10 and 11
+- Ctrl+C, Ctrl+V, and other shortcuts remain functional
