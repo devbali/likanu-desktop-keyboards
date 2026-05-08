@@ -41,7 +41,8 @@ A custom QWERTY-based keyboard layout with specialized character mappings for li
 
 - **Linux**: Use your desktop environment's keyboard indicator (GNOME/KDE/XFCE top panel) or `setxkbmap -layout us` to switch back
 - **macOS**: Use the Input Source menu in the menu bar (flag icon) or `Cmd+Space`
-- **Windows**: Press `Ctrl+Shift+L` to toggle between Likanu and normal QWERTY
+- **Windows** (system layout): **Win+Space** to switch between keyboards
+- **Windows** (AutoHotkey method): **Ctrl+Shift+L** to toggle
 
 ## Installation
 
@@ -72,36 +73,28 @@ Then:
 
 ### Windows
 
-**Modern method (AutoHotkey):**
-```powershell
-# Run PowerShell as Administrator
-cd windows
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-.\Install.ps1
-```
+1. Download [Microsoft Keyboard Layout Creator (MSKLC)](https://www.microsoft.com/en-us/download/details.aspx?id=102134)
+2. Open MSKLC → File → Load Source File → `windows/likanu.klc`
+3. Project → Build DLL and Setup Package
+4. Run the generated `setup.exe` as Administrator
+5. Reboot
+6. Settings → Time & Language → Language → Options → Keyboards → Add → "Likanu Custom Layout"
+7. Switch with **Win+Space**
 
-The layout will:
-- Install AutoHotkey automatically if needed
-- Run on startup
-- Show a system tray icon
-- **Toggle with Ctrl+Shift+L** to switch between Likanu and normal QWERTY
-
-**Alternative:** Import `windows/CustomLayout.json` into PowerToys Keyboard Manager
-
-See `windows/BUILD.md` for details.
+See `windows/README.md` for detailed instructions and troubleshooting.
 
 ## Building from Source
 
 Each platform directory contains build/install scripts:
 - **Linux**: `install.sh` (requires xkbcomp)
 - **macOS**: `install.sh` (copies bundle)
-- **Windows**: `Install-CustomLayout.ps1` (uses AutoHotkey)
+- **Windows**: Use MSKLC to build from `likanu.klc` (see `windows/README.md`)
 
 ## Uninstalling
 
-- **Linux**: `setxkbmap -layout us && sudo rm /usr/share/X11/xkb/symbols/custom-layout`
+- **Linux**: `setxkbmap -layout us && sudo rm /usr/share/X11/xkb/symbols/customlayout`
 - **macOS**: `sudo rm -rf /Library/Keyboard\ Layouts/CustomLayout.bundle`
-- **Windows**: `.\Install-CustomLayout.ps1 -Uninstall`
+- **Windows**: Settings → Keyboards → Remove, or Control Panel → Uninstall Programs → "Likanu Custom Layout"
 
 ## License
 
